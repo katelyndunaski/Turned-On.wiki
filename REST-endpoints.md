@@ -90,3 +90,13 @@
 };
 
 -> returns HTTP status code 200 (success).
+
+### Get all Locations choices
+
+do a get request to this URL http://yosephradding.com:8000/giveMeRegions/
+
+->returns HTTP status code 200 (success) and an array of JS objects wiht code and Name. 
+
+Example:
+
+[{"code": "PRI", "name": "Providence, RI"}, {"code": "NNY", "name": "New York, NY"}, {"code": "SCA", "name": "San Francisco, CA"}, {"code": "ELM", "name": "East Lansing, MI"}] 

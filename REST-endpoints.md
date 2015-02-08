@@ -1,3 +1,21 @@
+### Create a new user account.
+
+.ajax({
+
+    type:"POST",
+
+    data:{"userPhoneNumber":"2063838296"},
+
+    url: "http://www.yosephradding.com:8000/create",
+
+    success: //Your success function,
+
+    ...
+
+};
+
+-> returns HTTP status code 200 (success).
+
 ### Generate an SMS to the user that contains a verification code.
 
 .ajax({

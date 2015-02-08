@@ -9,7 +9,7 @@ http://www.yosephradding.com:8000/sendSmsVerificationCode/2063838296
 
     type:"POST",
 
-    data:{"number":forPhoneNumber,"code":1234},
+    data:{"number":forPhoneNumber,"verificationCode":1234},
 
     url: "http://www.yosephradding.com:8000/checkWhetherSmsVerificationCodeIsValidAndReturnAToken/",
 
@@ -29,7 +29,7 @@ http://www.yosephradding.com:8000/sendSmsVerificationCode/2063838296
 
     type:"POST",
 
-    data:{"number":forPhoneNumber,"code":123456789},
+    data:{"number":forPhoneNumber,"securityToken":123456789},
 
     url: "http://www.yosephradding.com:8000/getUserInfo/",
 

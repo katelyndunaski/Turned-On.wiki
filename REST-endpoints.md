@@ -4,7 +4,7 @@
 
     type:"POST",
 
-    data:{"userPhoneNumber":"2063838296"},
+    data:{"userPhoneNumber":"2063838296", "firstName":"Adam", "regionCode":"SCA"},
 
     url: "http://www.yosephradding.com:8000/create",
 

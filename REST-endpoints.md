@@ -92,3 +92,21 @@
 -> returns HTTP status code 200 (success).
 
 -> or if the token has expired, it returns HTTP status code 401.
+
+### Subscribe User To Group
+
+.ajax({
+
+    type:"POST",
+
+    data:{"userPhoneNumber":"2063838296", "groupName":"dogs", "regionCode":"SCA", "securityToken":123456789},
+
+    url: "http://www.yosephradding.com:8000/subscribeUserToGroup",
+
+    success: //Your success function,
+
+    ...
+
+};
+
+-> returns HTTP status code 200 (success).

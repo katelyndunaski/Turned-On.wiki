@@ -19,3 +19,5 @@ http://www.yosephradding.com:8000/getUserInfo/forPhoneNumber/2063838296/withToke
 -> returns HTTP status code 200 (success) and JSON object in the body of the response: {"firstName":"Adam", {"dogs":"on", "cats":"off", "dolphins":"on"}, "location":"San Francisco, CA"}
 
 -> or if the token has expired, it returns HTTP status code 401.
+
+### Subscribes a user to a 

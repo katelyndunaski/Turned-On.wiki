@@ -79,7 +79,7 @@
 
     type:"POST",
 
-    data:{"userPhoneNumber":"2063838296", "groupName":"dogs", "regionCode":"SCA", "securityToken":123456789},
+    data:{"userPhoneNumber":"2063838296", "groupName":"dogs", "securityToken":123456789},
 
     url: "http://www.yosephradding.com:8000/subscribeUserToGroup",
 

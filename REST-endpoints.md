@@ -1,6 +1,8 @@
 ### Generate an SMS to the user that contains a verification code.
 
-http://www.yosephradding.com:8000/sendSmsVerificationCode/2063838296
+http://www.yosephradding.com:8000/sendSmsVerificationCode
+
+data:{"userPhoneNumberToVerify":"2063838296"}
 
 -> returns HTTP status code 200 (success).
 

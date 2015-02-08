@@ -1,8 +1,18 @@
 ### Generate an SMS to the user that contains a verification code.
 
-http://www.yosephradding.com:8000/sendSmsVerificationCode
+.ajax({
 
-data:{"userPhoneNumberToVerify":"2063838296"}
+    type:"POST",
+
+    data:{"userPhoneNumberToVerify":"2063838296"},
+
+    url: "http://www.yosephradding.com:8000/sendSmsVerificationCode",
+
+    success: //Your success function,
+
+    ...
+
+};
 
 -> returns HTTP status code 200 (success).
 
@@ -64,4 +74,3 @@ data:{"userPhoneNumberToVerify":"2063838296"}
 -> returns HTTP status code 200 (success).
 
 -> or if the token has expired, it returns HTTP status code 401.
-

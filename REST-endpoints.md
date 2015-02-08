@@ -6,11 +6,17 @@ http://www.yosephradding.com:8000/sendSmsVerificationCode/2063838296
 
 ### Check whether an SMS code is valid for a user, and returns a new token for all future interactions.
 .ajax({
+
     type:"POST",
+
     data:{"number":forPhoneNumber,"code":1234},
+
     url: "http://www.yosephradding.com:8000/checkWhetherSmsVerificationCodeIsValidAndReturnAToken/",
+
     success: //Your success function,
+
     ...
+
 };
 
 -> returns HTTP status code 200 (success) and JSON object in the body of the response: {"authToken":123456789}
@@ -20,11 +26,17 @@ http://www.yosephradding.com:8000/sendSmsVerificationCode/2063838296
 ### Gets user info (name, location, groups with on/off status) for a user. Requires token for auth.
 
 .ajax({
+
     type:"POST",
+
     data:{"number":forPhoneNumber,"code":123456789},
+
     url: "http://www.yosephradding.com:8000/getUserInfo/",
+
     success: //Your success function,
+
     ...
+
 };
 
 -> returns HTTP status code 200 (success) and JSON object in the body of the response: {"firstName":"Adam", {"dogs":"on", "cats":"off", "dolphins":"on"}, "location":"San Francisco, CA"}
@@ -34,11 +46,17 @@ http://www.yosephradding.com:8000/sendSmsVerificationCode/2063838296
 ### Subscribes a user to a group. They will be "turned on" by default.
 
 .ajax({
+
     type:"POST",
+
     data:{"number":forPhoneNumber,"code":token,"toGroup":groupName,"inRegion":inRegion},
+
     url: "http://www.yosephradding.com:8000/subscribeUserToGroup/",
+
     success: //Your success function,
+
     ...
+
 };
 
 -> returns HTTP status code 200 (success).

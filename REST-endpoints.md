@@ -41,7 +41,7 @@
 
     data:{"number":forPhoneNumber,"verificationCode":1234},
 
-    url: "http://www.yosephradding.com:8000/checkWhetherSmsVerificationCodeIsValidAndReturnAToken/",
+    url: "http://www.yosephradding.com:8000/checkWhetherSmsVerificationCodeIsValidAndReturnAToken",
 
     success: //Your success function,
 
@@ -61,7 +61,7 @@
 
     data:{"number":forPhoneNumber,"securityToken":123456789},
 
-    url: "http://www.yosephradding.com:8000/getUserInfo/",
+    url: "http://www.yosephradding.com:8000/getUserInfo",
 
     success: //Your success function,
 
@@ -81,7 +81,7 @@
 
     data:{"number":forPhoneNumber,"code":token,"toGroup":groupName,"inRegion":inRegion},
 
-    url: "http://www.yosephradding.com:8000/subscribeUserToGroup/",
+    url: "http://www.yosephradding.com:8000/subscribeUserToGroup",
 
     success: //Your success function,
 

@@ -20,4 +20,11 @@ http://www.yosephradding.com:8000/getUserInfo/forPhoneNumber/2063838296/withToke
 
 -> or if the token has expired, it returns HTTP status code 401.
 
-### Subscribes a user to a 
+### Subscribes a user to a group. They will be "turned on" by default.
+
+http://www.yosephradding.com:8000/subscribeUserToGroup/forPhoneNumber/2063838296/toGroup/cats/inRegion/SFC/withToken/123456789
+
+-> returns HTTP status code 200 (success).
+
+-> or if the token has expired, it returns HTTP status code 401.
+
